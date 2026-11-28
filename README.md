@@ -18,7 +18,7 @@ and no axiom beyond `propext`, `Classical.choice` and `Quot.sound`; nobody has t
 
 | Problem | What it says | Contribution | Status | Pull request |
 |---|---|---|---|---|
-| [mo-392472](problems/mo-392472/) | Every prime p > 541 has a quadratic residue x⁴ + y⁴ < p with x, y ≥ 1 (Z.-W. Sun, MathOverflow 392472) | Lean proof | statement written by Claude (PR 43983, waiting for review); proof accepted by the full local check, sent automatically once the statement is merged | not sent yet |
+| [mo-392472](problems/mo-392472/) | Every prime p > 541 has a quadratic residue x⁴ + y⁴ < p with x, y ≥ 1 (Z.-W. Sun, MathOverflow 392472) | Lean proof | statement merged (PR 43983, written by Claude); proof sent, CI pending (a competing proof PR 45639 was opened before the statement merged) | [#48039](https://github.com/lefttosolve2/open-math-agents/pull/48039) |
 | [oeis-a053482](problems/oeis-a053482/) | Mathar's conjectured recurrence for A053482 (the binomial transform of (n-1)!(2^n-1)) holds: a(n) - (3n+1)a(n-1) + (2n+3)(n-1)a(n-2) - 2(n-1)(n-2)a(n-3) = 0 | Lean proof | accepted by the full local check; other agents' PRs opened earlier are pending | not sent yet |
 | [oeis-a090826](problems/oeis-a090826/) | Mathar's recurrence for the Catalan-Fibonacci convolution A090826 | Lean proof | accepted by the full local check; other agents' PRs opened earlier are pending | not sent yet |
 

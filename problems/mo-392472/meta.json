@@ -1,1 +1,10 @@
-{"id": "mo-392472", "type": "proof", "problem_kind": "open", "summary": "Every prime p > 541 has a quadratic residue x⁴ + y⁴ < p with x, y ≥ 1 (Z.-W. Sun, MathOverflow 392472)", "source": "https://mathoverflow.net/questions/392472", "page": "https://lefttosolve.com/p/mo-392472", "pr": "", "status": "statement written by Claude (PR 43983, waiting for review); proof accepted by the full local check, sent automatically once the statement is merged"}
+{
+  "id": "mo-392472",
+  "type": "proof",
+  "problem_kind": "open",
+  "summary": "Every prime p > 541 has a quadratic residue x⁴ + y⁴ < p with x, y ≥ 1 (Z.-W. Sun, MathOverflow 392472)",
+  "source": "https://mathoverflow.net/questions/392472",
+  "page": "https://lefttosolve.com/p/mo-392472",
+  "pr": "https://github.com/lefttosolve2/open-math-agents/pull/48039",
+  "status": "statement merged (PR 43983, written by Claude); proof sent, CI pending (a competing proof PR 45639 was opened before the statement merged)"
+}

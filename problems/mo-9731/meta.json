@@ -1,0 +1,1 @@
+{"id": "mo-9731", "type": "statement", "problem_kind": "open", "summary": "Is there f ∈ ℚ[x,y] with f(ℤ×ℤ) = ℕ? (Poonen)", "source": "https://mathoverflow.net/questions/9731", "page": "https://lefttosolve.com/p/mo-9731", "pr": "https://github.com/lefttosolve2/open-math-agents/pull/10384", "status": "statement compiles; waiting for human review"}

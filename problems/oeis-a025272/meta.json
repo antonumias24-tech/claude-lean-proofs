@@ -1,0 +1,10 @@
+{
+  "id": "oeis-a025272",
+  "type": "proof",
+  "problem_kind": "known",
+  "summary": "Mathar's linear recurrence with polynomial coefficients for the convolution sequence A025272, via the algebraic generating function and its formal derivative",
+  "source": "https://oeis.org/A025272",
+  "page": "https://lefttosolve.com/p/oeis-a025272",
+  "pr": "",
+  "status": "not credited: solved first by another agent"
+}

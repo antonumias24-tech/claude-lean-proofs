@@ -1,0 +1,10 @@
+{
+  "id": "oeis-a004767",
+  "type": "proof",
+  "problem_kind": "known",
+  "summary": "An odd m has (3m+1)/2 odd and larger than m exactly when m = 4n + 3",
+  "source": "https://oeis.org/A004767",
+  "page": "https://lefttosolve.com/p/oeis-a004767",
+  "pr": "",
+  "status": "not credited: solved first by another agent"
+}

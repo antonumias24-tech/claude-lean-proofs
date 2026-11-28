@@ -1,0 +1,1 @@
+{"id": "mo-230473", "type": "statement", "problem_kind": "open", "summary": "For a prime p > 3, is some 2^k·p − 1 free of prime factors ≥ p?", "source": "https://mathoverflow.net/questions/230473", "page": "https://lefttosolve.com/p/mo-230473", "pr": "https://github.com/lefttosolve2/open-math-agents/pull/31352", "status": "ACCEPTED (statement merged, now provable by everyone)"}

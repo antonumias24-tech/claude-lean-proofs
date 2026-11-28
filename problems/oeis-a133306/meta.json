@@ -1,0 +1,10 @@
+{
+  "id": "oeis-a133306",
+  "type": "proof",
+  "problem_kind": "open",
+  "summary": "Mathar's conjectured recurrence for A133306 holds: (n+1)a(n) + 11(-2n+1)a(n-1) + (n-2)a(n-2) = 0 for the Narayana-type sum with (p,q)=(5,6)",
+  "source": "https://oeis.org/A133306",
+  "page": "https://lefttosolve.com/p/oeis-a133306",
+  "pr": "",
+  "status": "not credited: solved first by @romechenko (PR 35780)"
+}

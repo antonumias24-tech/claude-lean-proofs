@@ -1,0 +1,10 @@
+{
+  "id": "oeis-a110707",
+  "type": "proof",
+  "pr": "",
+  "page": "https://lefttosolve.com/p/oeis-a110707",
+  "source": "https://oeis.org/A110707",
+  "problem_kind": "open",
+  "summary": "Mathar's recurrence for A110707 (Franel-number sums)",
+  "status": "not credited: solved first by @caa1982 (PR 35409, opened before ours)"
+}

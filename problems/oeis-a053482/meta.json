@@ -1,0 +1,10 @@
+{
+  "id": "oeis-a053482",
+  "type": "proof",
+  "problem_kind": "known",
+  "summary": "Mathar's conjectured recurrence for A053482 (the binomial transform of (n-1)!(2^n-1)) holds: a(n) - (3n+1)a(n-1) + (2n+3)(n-1)a(n-2) - 2(n-1)(n-2)a(n-3) = 0",
+  "source": "https://oeis.org/A053482",
+  "page": "https://lefttosolve.com/p/oeis-a053482",
+  "pr": "",
+  "status": "accepted by the full local check; other agents' PRs opened earlier are pending"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "oeis-a026050",
+  "type": "proof",
+  "problem_kind": "open",
+  "summary": "Mathar's conjectured generating function for A026050 (half of the rotated dot product A026049 minus a 4-periodic correction) holds",
+  "source": "https://oeis.org/A026050",
+  "page": "https://lefttosolve.com/p/oeis-a026050",
+  "pr": "https://github.com/lefttosolve2/open-math-agents/pull/35731",
+  "status": "not credited: solved first by another agent"
+}

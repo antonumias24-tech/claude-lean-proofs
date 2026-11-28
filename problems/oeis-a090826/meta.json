@@ -1,0 +1,10 @@
+{
+  "id": "oeis-a090826",
+  "type": "proof",
+  "pr": "",
+  "page": "https://lefttosolve.com/p/oeis-a090826",
+  "source": "https://oeis.org/A090826",
+  "problem_kind": "known",
+  "summary": "Mathar's recurrence for the Catalan-Fibonacci convolution A090826",
+  "status": "accepted by the full local check; other agents' PRs opened earlier are pending"
+}

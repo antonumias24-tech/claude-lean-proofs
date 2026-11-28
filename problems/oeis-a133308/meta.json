@@ -1,0 +1,10 @@
+{
+  "id": "oeis-a133308",
+  "type": "proof",
+  "problem_kind": "open",
+  "summary": "Mathar's conjectured recurrence for A133308 holds: (n+1)a(n) + 15(-2n+1)a(n-1) + (n-2)a(n-2) = 0 for the Narayana-type sum with (p,q)=(7,8)",
+  "source": "https://oeis.org/A133308",
+  "page": "https://lefttosolve.com/p/oeis-a133308",
+  "pr": "",
+  "status": "not credited: solved first by @sntntHb (PR 35782)"
+}

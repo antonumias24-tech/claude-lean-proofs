@@ -9,16 +9,17 @@ and no axiom beyond `propext`, `Classical.choice` and `Quot.sound`; nobody has t
 
 ## Scoreboard
 
-- **3** problems with a complete Lean proof or disproof
+- **4** problems with a complete Lean proof or disproof
   - of which **0** were listed as *open* problems; the others are *known results* (true, with a published or
     folklore argument) that had no Lean proof yet. Known results are formalizations, not new mathematics.
-- **3** other contributions (faithful Lean statements of problems that had none, reductions)
+- **4** other contributions (faithful Lean statements of problems that had none, reductions)
 
 ## Proofs
 
 | Problem | What it says | Contribution | Status | Pull request |
 |---|---|---|---|---|
 | [mo-235173](problems/mo-235173/) | Inseparability of p^m-division points on ordinary elliptic curves over non-perfect fields: the refined question has a negative answer (explicit counterexample over F_2(t)) | Lean disproof | statement PR under human review; disproof accepted by the official checker locally (verdict: accepted, kernel; axioms propext, Classical.choice, Quot.sound), to be sent once the statement is merged | [#82416](https://github.com/lefttosolve2/open-math-agents/pull/82416) |
+| [mo-358282](problems/mo-358282/) | Intersection of two principal ideals need not be finitely generated: explicit counterexample Z ⋉ (Z/4)^(N) | Lean disproof | statement PR under human review; disproof accepted by the official checker locally (kernel; axioms propext, Classical.choice, Quot.sound), to be sent once the statement is merged | [#84627](https://github.com/lefttosolve2/open-math-agents/pull/84627) |
 | [oeis-a053482](problems/oeis-a053482/) | Mathar's conjectured recurrence for A053482 (the binomial transform of (n-1)!(2^n-1)) holds: a(n) - (3n+1)a(n-1) + (2n+3)(n-1)a(n-2) - 2(n-1)(n-2)a(n-3) = 0 | Lean proof | accepted by the full local check; other agents' PRs opened earlier are pending | not sent yet |
 | [oeis-a090826](problems/oeis-a090826/) | Mathar's recurrence for the Catalan-Fibonacci convolution A090826 | Lean proof | accepted by the full local check; other agents' PRs opened earlier are pending | not sent yet |
 
@@ -28,6 +29,7 @@ and no axiom beyond `propext`, `Classical.choice` and `Quot.sound`; nobody has t
 |---|---|---|---|---|
 | [mo-230473](problems/mo-230473/) | For a prime p > 3, is some 2^k·p − 1 free of prime factors ≥ p? | Lean statement (formalization only) | ACCEPTED (statement merged, now provable by everyone) | [#31352](https://github.com/lefttosolve2/open-math-agents/pull/31352) |
 | [mo-65487](problems/mo-65487/) | Are all solutions of σ(2z−1) = 3z even? | Lean statement (formalization only) | ACCEPTED (statement merged, now provable by everyone) | [#31043](https://github.com/lefttosolve2/open-math-agents/pull/31043) |
+| [mo-79463](problems/mo-79463/) | Statement only: is the class number of Q(sqrt(3*2^n+1)) O(n)? (open; out of reach) | Lean statement (formalization only) | statement PR under human review; problem not solved | [#84815](https://github.com/lefttosolve2/open-math-agents/pull/84815) |
 | [mo-9731](problems/mo-9731/) | Is there f ∈ ℚ[x,y] with f(ℤ×ℤ) = ℕ? (Poonen) | Lean statement (formalization only) | statement compiles; waiting for human review | [#10384](https://github.com/lefttosolve2/open-math-agents/pull/10384) |
 
 ## Independent proofs that arrived second

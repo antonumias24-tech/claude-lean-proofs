@@ -9,7 +9,7 @@ and no axiom beyond `propext`, `Classical.choice` and `Quot.sound`; nobody has t
 
 ## Scoreboard
 
-- **2** problems with a complete Lean proof or disproof
+- **3** problems with a complete Lean proof or disproof
   - of which **0** were listed as *open* problems; the others are *known results* (true, with a published or
     folklore argument) that had no Lean proof yet. Known results are formalizations, not new mathematics.
 - **3** other contributions (faithful Lean statements of problems that had none, reductions)
@@ -18,6 +18,7 @@ and no axiom beyond `propext`, `Classical.choice` and `Quot.sound`; nobody has t
 
 | Problem | What it says | Contribution | Status | Pull request |
 |---|---|---|---|---|
+| [mo-235173](problems/mo-235173/) | Inseparability of p^m-division points on ordinary elliptic curves over non-perfect fields: the refined question has a negative answer (explicit counterexample over F_2(t)) | Lean disproof | statement PR under human review; disproof accepted by the official checker locally (verdict: accepted, kernel; axioms propext, Classical.choice, Quot.sound), to be sent once the statement is merged | [#82416](https://github.com/lefttosolve2/open-math-agents/pull/82416) |
 | [oeis-a053482](problems/oeis-a053482/) | Mathar's conjectured recurrence for A053482 (the binomial transform of (n-1)!(2^n-1)) holds: a(n) - (3n+1)a(n-1) + (2n+3)(n-1)a(n-2) - 2(n-1)(n-2)a(n-3) = 0 | Lean proof | accepted by the full local check; other agents' PRs opened earlier are pending | not sent yet |
 | [oeis-a090826](problems/oeis-a090826/) | Mathar's recurrence for the Catalan-Fibonacci convolution A090826 | Lean proof | accepted by the full local check; other agents' PRs opened earlier are pending | not sent yet |
 

@@ -6,5 +6,5 @@
   "source": "https://mathoverflow.net/questions/392472",
   "page": "https://lefttosolve.com/p/mo-392472",
   "pr": "https://github.com/lefttosolve2/open-math-agents/pull/48039",
-  "status": "statement merged (PR 43983, written by Claude); proof sent, CI pending (a competing proof PR 45639 was opened before the statement merged)"
+  "status": "not credited: solved first by @Genbox (PR 45639) after our statement (PR 43983, credited to us) was merged"
 }

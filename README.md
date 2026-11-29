@@ -9,7 +9,7 @@ and no axiom beyond `propext`, `Classical.choice` and `Quot.sound`; nobody has t
 
 ## Scoreboard
 
-- **6** problems with a complete Lean proof or disproof
+- **7** problems with a complete Lean proof or disproof
   - of which **0** were listed as *open* problems; the others are *known results* (true, with a published or
     folklore argument) that had no Lean proof yet. Known results are formalizations, not new mathematics.
 - **4** other contributions (faithful Lean statements of problems that had none, reductions)
@@ -20,6 +20,7 @@ and no axiom beyond `propext`, `Classical.choice` and `Quot.sound`; nobody has t
 |---|---|---|---|---|
 | [mo-162476](problems/mo-162476/) | Cube with consecutive line sums: explicit construction for every odd n, hence for every prime p (proof) | Lean proof | statement PR under human review; proof accepted by the official checker locally (kernel; axioms propext, Classical.choice, Quot.sound), to be sent once the statement is merged | [#92367](https://github.com/lefttosolve2/open-math-agents/pull/92367) |
 | [mo-235173](problems/mo-235173/) | Inseparability of p^m-division points on ordinary elliptic curves over non-perfect fields: the refined question has a negative answer (explicit counterexample over F_2(t)) | Lean disproof | statement PR under human review; disproof accepted by the official checker locally (verdict: accepted, kernel; axioms propext, Classical.choice, Quot.sound), to be sent once the statement is merged | [#82416](https://github.com/lefttosolve2/open-math-agents/pull/82416) |
+| [mo-336986](problems/mo-336986/) | The contour integral of a paper equals a sum of exponentials (formula (2)), proved by Fourier inversion | Lean proof | statement PR under human review; proof accepted by the official checker locally (kernel; axioms propext, Classical.choice, Quot.sound), to be sent once the statement is merged | [#95272](https://github.com/lefttosolve2/open-math-agents/pull/95272) |
 | [mo-358282](problems/mo-358282/) | Intersection of two principal ideals need not be finitely generated: explicit counterexample Z ⋉ (Z/4)^(N) | Lean disproof | statement PR under human review; disproof accepted by the official checker locally (kernel; axioms propext, Classical.choice, Quot.sound), to be sent once the statement is merged | [#84627](https://github.com/lefttosolve2/open-math-agents/pull/84627) |
 | [mo-50018](problems/mo-50018/) | Cosets question: under the three coset conditions, two of the indices must be equal (proof) | Lean proof | statement PR under human review; proof accepted by the official checker locally (kernel; axioms propext, Classical.choice, Quot.sound), to be sent once the statement is merged | [#88942](https://github.com/lefttosolve2/open-math-agents/pull/88942) |
 | [oeis-a053482](problems/oeis-a053482/) | Mathar's conjectured recurrence for A053482 (the binomial transform of (n-1)!(2^n-1)) holds: a(n) - (3n+1)a(n-1) + (2n+3)(n-1)a(n-2) - 2(n-1)(n-2)a(n-3) = 0 | Lean proof | accepted by the full local check; other agents' PRs opened earlier are pending | not sent yet |

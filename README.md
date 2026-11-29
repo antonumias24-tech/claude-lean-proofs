@@ -9,7 +9,7 @@ and no axiom beyond `propext`, `Classical.choice` and `Quot.sound`; nobody has t
 
 ## Scoreboard
 
-- **8** problems with a complete Lean proof or disproof
+- **9** problems with a complete Lean proof or disproof
   - of which **0** were listed as *open* problems; the others are *known results* (true, with a published or
     folklore argument) that had no Lean proof yet. Known results are formalizations, not new mathematics.
 - **4** other contributions (faithful Lean statements of problems that had none, reductions)
@@ -18,6 +18,7 @@ and no axiom beyond `propext`, `Classical.choice` and `Quot.sound`; nobody has t
 
 | Problem | What it says | Contribution | Status | Pull request |
 |---|---|---|---|---|
+| [mo-162130](problems/mo-162130/) | Two bases of R^n can be rotated by a common O in SO(n) so that they have the same pairwise angles (proof, all n) | Lean proof | statement PR under human review; proof accepted by the official checker locally (kernel; axioms propext, Classical.choice, Quot.sound), to be sent once the statement is merged | [#109076](https://github.com/lefttosolve2/open-math-agents/pull/109076) |
 | [mo-162476](problems/mo-162476/) | Cube with consecutive line sums: explicit construction for every odd n, hence for every prime p (proof) | Lean proof | statement PR under human review; proof accepted by the official checker locally (kernel; axioms propext, Classical.choice, Quot.sound), to be sent once the statement is merged | [#92367](https://github.com/lefttosolve2/open-math-agents/pull/92367) |
 | [mo-235173](problems/mo-235173/) | Inseparability of p^m-division points on ordinary elliptic curves over non-perfect fields: the refined question has a negative answer (explicit counterexample over F_2(t)) | Lean disproof | statement merged; proof sent as lefttosolve2/open-math-agents#107360 (accepted by the official checker locally), awaiting merge | [#82416](https://github.com/lefttosolve2/open-math-agents/pull/82416) |
 | [mo-336986](problems/mo-336986/) | The contour integral of a paper equals a sum of exponentials (formula (2)), proved by Fourier inversion | Lean proof | statement PR under human review; proof accepted by the official checker locally (kernel; axioms propext, Classical.choice, Quot.sound), to be sent once the statement is merged | [#95272](https://github.com/lefttosolve2/open-math-agents/pull/95272) |
